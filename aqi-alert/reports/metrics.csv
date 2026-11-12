@@ -1,0 +1,7 @@
+split,model,mae,rmse,n
+val,persistence,92.088,117.926,1090
+val,seasonal_naive_7d,81.403,114.878,1090
+val,gbdt,43.787,63.231,1090
+test,persistence,76.359,104.11,679
+test,seasonal_naive_7d,105.912,146.692,679
+test,gbdt,52.162,74.393,679

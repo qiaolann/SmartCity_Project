@@ -1,0 +1,7 @@
+split,model,threshold,precision,recall,f1,tp,fp,fn,tn
+val,persistence,75.0,0.494,0.493,0.493,281,288,289,232
+val,seasonal_naive_7d,75.0,0.586,0.581,0.583,331,234,239,286
+val,gbdt,75.0,0.724,0.861,0.787,491,187,79,333
+test,persistence,75.0,0.51,0.551,0.53,150,144,122,263
+test,seasonal_naive_7d,75.0,0.309,0.353,0.329,96,215,176,192
+test,gbdt,75.0,0.601,0.735,0.661,200,133,72,274

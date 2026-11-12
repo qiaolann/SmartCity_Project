@@ -1,0 +1,11 @@
+variant,split,mae,rmse,recall,n
+full,val,43.787,63.231,0.861,1090
+full,test,52.162,74.393,0.735,679
+no_weather,val,49.113,68.875,0.788,1090
+no_weather,test,56.98,79.944,0.695,679
+no_spatial,val,42.566,62.212,0.87,1090
+no_spatial,test,51.164,76.916,0.739,679
+no_weather_no_spatial,val,51.524,72.397,0.804,1090
+no_weather_no_spatial,test,55.332,82.375,0.688,679
+lags_only,val,72.706,98.612,0.547,1090
+lags_only,test,73.672,98.148,0.607,679

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.uv-cache/
+.mpl-cache/
+.home/
+data/raw/
+data/processed/
+models/*.joblib
+models/feature_columns.json
+reports/predictions.csv
+reports/quantile_predictions.csv
+
+.streamlit/secrets.toml
+.env

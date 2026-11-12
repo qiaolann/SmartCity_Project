@@ -1,0 +1,9 @@
+# private notes and topic exploration
+docs/
+
+# DSH / editor / OS files
+.dsh-ops-update-*.lock
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

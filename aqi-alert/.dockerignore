@@ -1,0 +1,13 @@
+.venv/
+.uv-cache/
+.home/
+.git/
+.github/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/
+models/
+reports/
+.streamlit/secrets.toml
+.env
